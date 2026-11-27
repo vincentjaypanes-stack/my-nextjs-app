@@ -13,9 +13,7 @@ export default function Home() {
         <h1 className="mt-4 text-3xl font-bold tracking-tight">
           Vincent Jay Panes
         </h1>
-        <p className="mt-2 text-sm text-slate-400">
-          Navigate between the Login and Profile routes below.
-        </p>
+        <p className="mt-2 text-sm text-slate-400">Updated</p>
 
         <div className="mt-8 flex flex-col gap-3">
           <Link
